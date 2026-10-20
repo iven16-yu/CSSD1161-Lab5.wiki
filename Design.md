@@ -2,7 +2,7 @@
 
 ## User Stories & Acceptance
 # User Stories
-
+- [User Stories & Acceptance](./Design#user-stories--acceptance)
 ## Story 1: As a user, I want to be able to create an account so that I can save my progress and preferences.
 
 ## Story 2: As a user, I want to be able to log in to my account so that I can access my saved information.
